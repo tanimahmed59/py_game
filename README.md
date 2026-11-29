@@ -36,3 +36,9 @@ BINARYBrain is a game developed using Python and the Pygame library. It includes
 Developed as a team project for CSE200 at Independent University, Bangladesh.
 
 This project helped us practice Python programming, game development fundamentals, problem-solving, and teamwork.
+
+## 👨‍💻 My Contribution
+
+- Contributed to the development of the game using Python and Pygame.
+- Worked collaboratively with team members on game development and implementation.
+- Participated in testing and improving the game functionality.
